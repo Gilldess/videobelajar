@@ -8,6 +8,8 @@
   --color-secondary: #333333ad;
   --color-tertiary: #3ecf4c;
   --color-quaternary: #ffffff;
+  --font-primary: "Poppins", sans-serif;
+  --font-secondary: "DM Sans", sans-serif;
 }
 /* header */
 header {
@@ -15,6 +17,7 @@ header {
   padding: 12px 120px;
   gap: 36px;
   align-items: center;
+  border-bottom: 1px solid var(--color-secondary);
 }
 .avatar {
   width: 40px;
@@ -31,8 +34,14 @@ nav {
 .logo {
   padding: 13px 22px;
 }
+.menubar {
+  flex-direction: column;
+  gap: 3px;
+  cursor: pointer;
+  display: none;
+}
 .kategori {
-  font-family: DM Sans;
+  font-family: var(--font-secondary);
   font-size: 16px;
   font-weight: 500;
   font-style: medium;
@@ -80,13 +89,13 @@ main {
   width: 920px;
 }
 .title h1 {
-  font-family: poppins;
+  font-family: var(--font-primary);
   font-weight: 700;
   font-style: bold;
   font-size: 48px;
 }
 .title p {
-  font-family: DM Sans;
+  font-family: var(--font-secondary);
   font-size: 16px;
   font-style: medium;
   font-weight: 500;
@@ -98,7 +107,7 @@ main {
   z-index: 1;
   border-style: none;
   background-color: var(--color-tertiary);
-  font-family: DM Sans;
+  font-family: var(--font-secondary);
   font-weight: 700;
   font-style: bold;
   font-size: 16px;
@@ -117,14 +126,15 @@ main {
 }
 .title-card h3 {
   margin-bottom: 10px;
-  font-family: poppins;
+  font-family: var(--font-primary);
   font-weight: 600;
   font-style: semibold;
   font-size: 32px;
+  line-height: 110%;
   color: var(--color-primary);
 }
 .title-card p {
-  font-family: DM Sans;
+  font-family: var(--font-secondary);
   font-style: medium;
   font-weight: 500;
   font-size: 16px;
@@ -135,6 +145,26 @@ main {
   position: relative;
   display: flex;
   align-items: center;
+}
+.filter-mobile {
+  display: none;
+}
+select {
+  padding: 5px 10px;
+  border-radius: 10px;
+  font-family: var(--font-secondary);
+  font-style: medium;
+  display: flex;
+  font-weight: 500;
+  font-size: 16px;
+  color: var(--color-primary);
+}
+select option {
+  font-family: var(--font-secondary);
+  font-style: medium;
+  font-weight: 500;
+  font-size: 16px;
+  color: var(--color-primary);
 }
 .line {
   position: absolute;
@@ -149,7 +179,7 @@ main {
 .filter p {
   color: var(--color-secondary);
   padding: 12px 36px 12px 0;
-  font-family: DM Sans;
+  font-family: var(--font-secondary);
   font-style: medium;
   font-weight: 500;
   font-size: 16px;
@@ -188,7 +218,6 @@ main {
   grid-template-columns: repeat(3, 1fr);
   column-gap: 24px;
   row-gap: 32px;
-  gap: 32px;
 }
 .content {
   display: flex;
@@ -199,8 +228,12 @@ main {
   border-radius: 10px;
   background: var(--color-quaternary);
 }
+.container-title {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
 .img-video {
-  width: 100%;
   height: 200px;
   overflow: hidden;
   border-radius: 10px;
@@ -210,19 +243,21 @@ main {
   height: 100%;
   object-fit: cover;
 }
-.title-video {
-  width: 344px;
+.container-author {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
 }
 .title-video h6 {
-  font-synthesis: poppins;
+  font-family: var(--font-primary);
   font-weight: 600;
   font-style: semibold;
-  font-size: 24px;
+  font-size: 18px;
   color: var(--color-primary);
-  margin-bottom: 10px;
+  margin-bottom: 8px;
 }
 .title-video p {
-  font-family: DM Sans;
+  font-family: var(--font-secondary);
   font-style: medium;
   font-weight: 500;
   font-size: 16px;
@@ -242,10 +277,11 @@ main {
 .author img {
   width: 40px;
   height: 40px;
+  object-fit: cover;
   border-radius: 10px;
 }
 .author-name p:first-child {
-  font-family: DM Sans;
+  font-family: var(--font-secondary);
   font-style: medium;
   font-weight: 500;
   font-size: 16px;
@@ -253,7 +289,7 @@ main {
   color: var(--color-primary);
 }
 .author-name p {
-  font-family: DM Sans;
+  font-family: var(--font-secondary);
   font-style: regular;
   font-weight: 400;
   font-size: 14px;
@@ -271,7 +307,7 @@ main {
   gap: 8px;
 }
 .rate p {
-  font-family: DM Sans;
+  font-family: var(--font-secondary);
   font-weight: 500;
   font-size: medium;
   font-size: 14px;
@@ -279,10 +315,10 @@ main {
   color: var(--color-secondary);
 }
 .cont-price h4 {
-  font-family: poppins;
+  font-family: var(--font-primary);
   font-weight: 600;
   font-style: semibold;
-  font-size: 18px;
+  font-size: 24px;
   color: var(--color-tertiary);
 }
 /* end videobelajar */
@@ -292,6 +328,8 @@ main {
   background-image: url(./img/bgImg2.jpg);
   background-position: center;
   background-size: cover;
+  border-radius: 4px;
+  overflow: hidden;
   background-repeat: no-repeat;
   padding: 92px 0;
   display: flex;
@@ -311,33 +349,35 @@ main {
   position: relative;
   z-index: 1;
   text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
 }
 .title-sub {
   width: 525px;
-  margin-bottom: 40px;
 }
 .title-sub p {
-  font-family: DM Sans;
+  font-family: var(--font-secondary);
   font-weight: 500;
   font-style: medium;
   font-size: 16px;
   letter-spacing: 0.2px;
-  color: #C1C2C4;
+  color: #c1c2c4;
 }
 .deskription h3 {
-  font-family: poppins;
+  font-family: var(--font-primary);
   font-weight: 700;
   font-style: bold;
   font-size: 36px;
 }
 .deskription p {
-  font-family: DM Sans;
+  font-family: var(--font-secondary);
   font-weight: 500;
   font-style: medium;
   font-size: 16px;
   letter-spacing: 0.2px;
-  color: #F4F5FA;
-  width: 100%;
+  color: #f4f5fa;
 }
 .input-sub {
   padding: 8px 8px 8px 32px;
@@ -347,7 +387,7 @@ main {
   justify-content: space-between;
 }
 .input-sub input {
-  font-family: DM Sans;
+  font-family: var(--font-secondary);
   font-weight: 400;
   font-size: 16px;
   font-style: medium;
@@ -355,14 +395,13 @@ main {
   color: var(--color-primary);
   border: none;
   outline: none;
-  width: 100%;
 }
 .input-sub button {
   padding: 10px 26px;
-  background: #FFBD3A;
+  background: #ffbd3a;
   border-radius: 10px;
   border-style: none;
-  font-family: DM Sans;
+  font-family: var(--font-secondary);
   font-style: bold;
   font-weight: 700;
   font-size: 16px;
@@ -370,10 +409,177 @@ main {
   color: var(--color-quaternary);
   cursor: pointer;
 }
+@media (max-width: 640px) {
+  /* footer */
+  footer {
+    overflow-x: hidden;
+  }
+  /* main */
+  main {
+    padding: 28px 20px;
+    gap: 24px;
+  }
+  .hero {
+    padding: 37px 20px;
+    gap: 24px;
+  }
+  .title {
+    gap: 12px;
+    width: fit-content;
+  }
+  .title h1 {
+    font-size: 24px;
+    text-align: center;
+    padding: 0 2px;
+  }
+  .title p {
+    font-size: 14px;
+    text-align: center;
+  }
+  .hero button {
+    padding: 10px 7.5px;
+    font-size: 14px;
+    font-weight: 400;
+    font-style: medium;
+    letter-spacing: 0;
+  }
+  /* videobelajar */
+  .videobelajar {
+    gap: 24px;
+  }
+  .title-card h3 {
+    font-size: 24px;
+  }
+  .title-card p {
+    font-size: 14px;
+    width: 90%;
+  }
+  .filter {
+    display: none;
+  }
+  .filter-mobile {
+    display: flex;
+  }
+  .container-video {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .content {
+    padding: 16px;
+    gap: 8px;
+  }
+  .container-title {
+    flex-direction: row;
+    gap: 12px;
+    align-items: center;
+  }
+  .img-video {
+    height: 82px;
+    width: 82px;
+  }
+  .img-video img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .title-video h6 {
+    font-size: 16px;
+    margin-bottom: 0;
+  }
+  .title-video p {
+    display: none;
+  }
+  .container-author {
+    gap: 8px;
+  }
+  .author {
+    gap: 8px;
+  }
+  .author img {
+    width: 36px;
+    height: 36px;
+  }
+  .author-name p:first-child {
+    font-size: 14px;
+  }
+  .author-name p:last-child {
+    font-size: 12px;
+  }
+  .author-name b {
+    display: none;
+  }
+  .author-nameb span {
+    display: none;
+  }
+  .cont-price h4 {
+    font-size: 20px;
+  }
+  /* subscribe */
+  .container-sub {
+    height: 400px;
+    display: flex;
+    justify-content: center;
+  }
+  .call {
+    padding: 0 20px;
+  }
+  .deskription h3 {
+    font-size: 24px;
+    font-weight: 600;
+  }
+  .deskription p {
+    font-size: 14px;
+    font-weight: 400;
+  }
+  .title-sub {
+    width: 280px;
+  }
+  .input-sub {
+    flex-direction: column;
+    gap: 16px;
+    padding: 0;
+    background: none;
+    width: 280px;
+    justify-content: center;
+    align-items: center
+  }
+  .input-sub input {
+    padding: 10px 8px 10px 12px;
+    border-radius: 10px;
+    text-align: center;
+    width: 100%;
+  }
+  .input-sub button {
+    width: 100%;
+  }
+  /* header */
+  header {
+    padding: 16px 24px;
+    border-bottom: 1px solid var(--color-secondary);
+    border-top: 1px solid var(--color-secondary);
+    justify-content: space-between;
+  }
+  .logo {
+    padding: 0;
+    width: 152px;
+  }
+  .kategori {
+    display: none;
+  }
+  .menubar {
+    display: flex;
+  }
+  .avatar {
+    display: none;
+  }
+}
 /* end subscribe */
 /* footer */
 footer {
   padding: 60px 120px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 .container-footer {
   display: flex;
@@ -390,7 +596,7 @@ footer {
   width: 355px;
 }
 .ket-videobelajar p:first-child {
-  font-family: DM Sans;
+  font-family: var(--font-secondary);
   font-weight: 700;
   font-style: bold;
   font-size: 18px;
@@ -398,7 +604,7 @@ footer {
   color: var(--color-primary);
 }
 .ket-videobelajar p {
-  font-family: DM Sans;
+  font-family: var(--font-secondary);
   font-weight: 400;
   font-style: medium;
   font-size: 16px;
@@ -408,4 +614,117 @@ footer {
 .menu-footer {
   display: flex;
   gap: 48px;
+}
+.kategori-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.kategori-footer p {
+  font-family: var(--font-secondary);
+  font-weight: 700;
+  font-style: bold;
+  font-size: 16px;
+  letter-spacing: 0.2px;
+  color: var(--color-primary);
+}
+.menu-kategori {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+.menu-kategori p {
+  font-family: var(--font-secondary);
+  font-weight: 500;
+  font-style: medium;
+  font-size: 16px;
+  letter-spacing: 0.2px;
+  color: var(--color-secondary);
+  cursor: pointer;
+}
+.perusahaan {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.perusahaan p {
+  font-family: var(--font-secondary);
+  font-weight: 700;
+  font-style: bold;
+  font-size: 16px;
+  letter-spacing: 0.2px;
+  color: var(--color-primary);
+}
+.menu-perusahaan {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+.menu-perusahaan p {
+  font-family: var(--font-secondary);
+  font-weight: 500;
+  font-style: medium;
+  font-size: 16px;
+  letter-spacing: 0.2px;
+  color: var(--color-secondary);
+  cursor: pointer;
+}
+.komunitas {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.komunitas p {
+  font-family: var(--font-secondary);
+  font-weight: 700;
+  font-style: bold;
+  font-size: 16px;
+  letter-spacing: 0.2px;
+  color: var(--color-primary);
+}
+.menu-komunitas {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+.menu-komunitas p {
+  font-family: var(--font-secondary);
+  font-weight: 500;
+  font-style: medium;
+  font-size: 16px;
+  letter-spacing: 0.2px;
+  color: var(--color-secondary);
+  cursor: pointer;
+}
+.shadow {
+  width: 100%;
+  padding-top: 32px;
+  border-bottom: 1px solid var(--color-secondary);
+}
+.container-media {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.container-media p {
+  font-family: var(--font-secondary);
+  font-weight: 500;
+  font-style: medium;
+  font-size: 16px;
+  letter-spacing: 0.2px;
+  color: var(--color-secondary);
+}
+.sosialmedia {
+  display: flex;
+  gap: 15px;
+}
+.sosialmedia i {
+  cursor: pointer;
+  height: 35px;
+  width: 35px;
+  border: 1.5px solid var(--color-secondary);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }

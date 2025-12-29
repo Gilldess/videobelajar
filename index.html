@@ -10,6 +10,10 @@
       href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
       rel="stylesheet"
     />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
     <title>videobelajar</title>
   </head>
   <body>
@@ -17,6 +21,11 @@
       <nav>
         <img class="logo" src="./img/Logo.png" alt="" />
         <p class="kategori">kategori</p>
+        <div class="menubar">
+          <div style="width: 20px; border-bottom: 3px solid #333333ad"></div>
+          <div style="width: 20px; border-bottom: 3px solid #333333ad"></div>
+          <div style="width: 20px; border-bottom: 3px solid #333333ad"></div>
+        </div>
       </nav>
       <img class="avatar" src="./img/Avatar.png" alt="" />
     </header>
@@ -50,23 +59,36 @@
           <p href="#">Bisnis</p>
           <div class="line"></div>
         </div>
+        <div class="filter-mobile">
+          <select name="kelas" id="kelas">
+            <option value="semua-kelas">Semua Kelas</option>
+            <option value="pemasaran">Pemasaran</option>
+            <option value="desain">Desain</option>
+            <option value="pengembangan-diri">Pengembangan Diri</option>
+            <option value="bisnis">Bisnis</option>
+          </select>
+        </div>
         <div class="container-video">
           <div class="content">
-            <div class="img-video">
-              <img src="./img/img1.jpg" alt="" />
-            </div>
-            <div class="title-video">
-              <h6>Big 4 Auditor Financial Analyst</h6>
-              <p>
-                Mulai transformasi dengan instruktur profesional, harga yang
-                terjangkau, dan kurikulum terbaik
-              </p>
-            </div>
-            <div class="author">
-              <img src="./img/author.png" alt="" />
-              <div class="author-name">
-                <p>Jenna Ortega</p>
-                <p>Senior Accountant di <b>Gojek</b></p>
+            <div class="container-title">
+              <div class="img-video">
+                <img src="./img/img1.jpg" alt="" />
+              </div>
+              <div class="container-author">
+                <div class="title-video">
+                  <h6>Big 4 Auditor Financial Analyst</h6>
+                  <p>
+                    Mulai transformasi dengan instruktur profesional, harga yang
+                    terjangkau, dan kurikulum terbaik
+                  </p>
+                </div>
+                <div class="author">
+                  <img src="./img/author.png" alt="" />
+                  <div class="author-name">
+                    <p>Jenna Ortega</p>
+                    <p>Senior Accountant <span>di</span> <b>Gojek</b></p>
+                  </div>
+                </div>
               </div>
             </div>
             <div class="cont-price">
@@ -78,21 +100,25 @@
             </div>
           </div>
           <div class="content">
-            <div class="img-video">
-              <img src="./img/img2.jpg" alt="" />
-            </div>
-            <div class="title-video">
-              <h6>Big 4 Auditor Financial Analyst</h6>
-              <p>
-                Mulai transformasi dengan instruktur profesional, harga yang
-                terjangkau, dan kurikulum terbaik
-              </p>
-            </div>
-            <div class="author">
-              <img src="./img/Avatar1.png" alt="" />
-              <div class="author-name">
-                <p>Jenna Ortega</p>
-                <p>Senior Accountant di <b>Gojek</b></p>
+            <div class="container-title">
+              <div class="img-video">
+                <img src="./img/img2.jpg" alt="" />
+              </div>
+              <div class="container-author">
+                <div class="title-video">
+                  <h6>Big 4 Auditor Financial Analyst</h6>
+                  <p>
+                    Mulai transformasi dengan instruktur profesional, harga yang
+                    terjangkau, dan kurikulum terbaik
+                  </p>
+                </div>
+                <div class="author">
+                  <img src="./img/Avatar1.png" alt="" />
+                  <div class="author-name">
+                    <p>Jenna Ortega</p>
+                    <p>Senior Accountant di <b>Gojek</b></p>
+                  </div>
+                </div>
               </div>
             </div>
             <div class="cont-price">
@@ -104,21 +130,25 @@
             </div>
           </div>
           <div class="content">
-            <div class="img-video">
-              <img src="./img/img3.jpg" alt="" />
-            </div>
-            <div class="title-video">
-              <h6>Big 4 Auditor Financial Analyst</h6>
-              <p>
-                Mulai transformasi dengan instruktur profesional, harga yang
-                terjangkau, dan kurikulum terbaik
-              </p>
-            </div>
-            <div class="author">
-              <img src="./img/Avatar2.png" alt="" />
-              <div class="author-name">
-                <p>Jenna Ortega</p>
-                <p>Senior Accountant di <b>Gojek</b></p>
+            <div class="container-title">
+              <div class="img-video">
+                <img src="./img/img3.jpg" alt="" />
+              </div>
+              <div class="container-author">
+                <div class="title-video">
+                  <h6>Big 4 Auditor Financial Analyst</h6>
+                  <p>
+                    Mulai transformasi dengan instruktur profesional, harga yang
+                    terjangkau, dan kurikulum terbaik
+                  </p>
+                </div>
+                <div class="author">
+                  <img src="./img/Avatar2.png" alt="" />
+                  <div class="author-name">
+                    <p>Jenna Ortega</p>
+                    <p>Senior Accountant di <b>Gojek</b></p>
+                  </div>
+                </div>
               </div>
             </div>
             <div class="cont-price">
@@ -130,21 +160,25 @@
             </div>
           </div>
           <div class="content">
-            <div class="img-video">
-              <img src="./img/img4.jpg" alt="" />
-            </div>
-            <div class="title-video">
-              <h6>Big 4 Auditor Financial Analyst</h6>
-              <p>
-                Mulai transformasi dengan instruktur profesional, harga yang
-                terjangkau, dan kurikulum terbaik
-              </p>
-            </div>
-            <div class="author">
-              <img src="./img/Avatar3.png" alt="" />
-              <div class="author-name">
-                <p>Jenna Ortega</p>
-                <p>Senior Accountant di <b>Gojek</b></p>
+            <div class="container-title">
+              <div class="img-video">
+                <img src="./img/img4.jpg" alt="" />
+              </div>
+              <div class="container-author">
+                <div class="title-video">
+                  <h6>Big 4 Auditor Financial Analyst</h6>
+                  <p>
+                    Mulai transformasi dengan instruktur profesional, harga yang
+                    terjangkau, dan kurikulum terbaik
+                  </p>
+                </div>
+                <div class="author">
+                  <img src="./img/Avatar3.png" alt="" />
+                  <div class="author-name">
+                    <p>Jenna Ortega</p>
+                    <p>Senior Accountant di <b>Gojek</b></p>
+                  </div>
+                </div>
               </div>
             </div>
             <div class="cont-price">
@@ -156,21 +190,25 @@
             </div>
           </div>
           <div class="content">
-            <div class="img-video">
-              <img src="./img/img5.jpg" alt="" />
-            </div>
-            <div class="title-video">
-              <h6>Big 4 Auditor Financial Analyst</h6>
-              <p>
-                Mulai transformasi dengan instruktur profesional, harga yang
-                terjangkau, dan kurikulum terbaik
-              </p>
-            </div>
-            <div class="author">
-              <img src="./img/Avatar4.png" alt="" />
-              <div class="author-name">
-                <p>Jenna Ortega</p>
-                <p>Senior Accountant di <b>Gojek</b></p>
+            <div class="container-title">
+              <div class="img-video">
+                <img src="./img/img5.jpg" alt="" />
+              </div>
+              <div class="container-author">
+                <div class="title-video">
+                  <h6>Big 4 Auditor Financial Analyst</h6>
+                  <p>
+                    Mulai transformasi dengan instruktur profesional, harga yang
+                    terjangkau, dan kurikulum terbaik
+                  </p>
+                </div>
+                <div class="author">
+                  <img src="./img/Avatar4.png" alt="" />
+                  <div class="author-name">
+                    <p>Jenna Ortega</p>
+                    <p>Senior Accountant di <b>Gojek</b></p>
+                  </div>
+                </div>
               </div>
             </div>
             <div class="cont-price">
@@ -182,21 +220,25 @@
             </div>
           </div>
           <div class="content">
-            <div class="img-video">
-              <img src="./img/img6.jpg" alt="" />
-            </div>
-            <div class="title-video">
-              <h6>Big 4 Auditor Financial Analyst</h6>
-              <p>
-                Mulai transformasi dengan instruktur profesional, harga yang
-                terjangkau, dan kurikulum terbaik
-              </p>
-            </div>
-            <div class="author">
-              <img src="./img/Avatar5.png" alt="" />
-              <div class="author-name">
-                <p>Jenna Ortega</p>
-                <p>Senior Accountant di <b>Gojek</b></p>
+            <div class="container-title">
+              <div class="img-video">
+                <img src="./img/img6.jpg" alt="" />
+              </div>
+              <div class="container-author">
+                <div class="title-video">
+                  <h6>Big 4 Auditor Financial Analyst</h6>
+                  <p>
+                    Mulai transformasi dengan instruktur profesional, harga yang
+                    terjangkau, dan kurikulum terbaik
+                  </p>
+                </div>
+                <div class="author">
+                  <img src="./img/Avatar5.png" alt="" />
+                  <div class="author-name">
+                    <p>Jenna Ortega</p>
+                    <p>Senior Accountant di <b>Gojek</b></p>
+                  </div>
+                </div>
               </div>
             </div>
             <div class="cont-price">
@@ -208,21 +250,25 @@
             </div>
           </div>
           <div class="content">
-            <div class="img-video">
-              <img src="./img/img7.jpg" alt="" />
-            </div>
-            <div class="title-video">
-              <h6>Big 4 Auditor Financial Analyst</h6>
-              <p>
-                Mulai transformasi dengan instruktur profesional, harga yang
-                terjangkau, dan kurikulum terbaik
-              </p>
-            </div>
-            <div class="author">
-              <img src="./img/Avatar6.png" alt="" />
-              <div class="author-name">
-                <p>Jenna Ortega</p>
-                <p>Senior Accountant di <b>Gojek</b></p>
+            <div class="container-title">
+              <div class="img-video">
+                <img src="./img/img7.jpg" alt="" />
+              </div>
+              <div class="container-author">
+                <div class="title-video">
+                  <h6>Big 4 Auditor Financial Analyst</h6>
+                  <p>
+                    Mulai transformasi dengan instruktur profesional, harga yang
+                    terjangkau, dan kurikulum terbaik
+                  </p>
+                </div>
+                <div class="author">
+                  <img src="./img/Avatar6.png" alt="" />
+                  <div class="author-name">
+                    <p>Jenna Ortega</p>
+                    <p>Senior Accountant di <b>Gojek</b></p>
+                  </div>
+                </div>
               </div>
             </div>
             <div class="cont-price">
@@ -234,21 +280,25 @@
             </div>
           </div>
           <div class="content">
-            <div class="img-video">
-              <img src="./img/img8.jpg" alt="" />
-            </div>
-            <div class="title-video">
-              <h6>Big 4 Auditor Financial Analyst</h6>
-              <p>
-                Mulai transformasi dengan instruktur profesional, harga yang
-                terjangkau, dan kurikulum terbaik
-              </p>
-            </div>
-            <div class="author">
-              <img src="./img/Avatar7.png" alt="" />
-              <div class="author-name">
-                <p>Jenna Ortega</p>
-                <p>Senior Accountant di <b>Gojek</b></p>
+            <div class="container-title">
+              <div class="img-video">
+                <img src="./img/img8.jpg" alt="" />
+              </div>
+              <div class="container-author">
+                <div class="title-video">
+                  <h6>Big 4 Auditor Financial Analyst</h6>
+                  <p>
+                    Mulai transformasi dengan instruktur profesional, harga yang
+                    terjangkau, dan kurikulum terbaik
+                  </p>
+                </div>
+                <div class="author">
+                  <img src="./img/Avatar7.png" alt="" />
+                  <div class="author-name">
+                    <p>Jenna Ortega</p>
+                    <p>Senior Accountant di <b>Gojek</b></p>
+                  </div>
+                </div>
               </div>
             </div>
             <div class="cont-price">
@@ -260,21 +310,25 @@
             </div>
           </div>
           <div class="content">
-            <div class="img-video">
-              <img src="./img/img9.jpg" alt="" />
-            </div>
-            <div class="title-video">
-              <h6>Big 4 Auditor Financial Analyst</h6>
-              <p>
-                Mulai transformasi dengan instruktur profesional, harga yang
-                terjangkau, dan kurikulum terbaik
-              </p>
-            </div>
-            <div class="author">
-              <img src="./img/Avatar8.png" alt="" />
-              <div class="author-name">
-                <p>Jenna Ortega</p>
-                <p>Senior Accountant di <b>Gojek</b></p>
+            <div class="container-title">
+              <div class="img-video">
+                <img src="./img/img9.jpg" alt="" />
+              </div>
+              <div class="container-author">
+                <div class="title-video">
+                  <h6>Big 4 Auditor Financial Analyst</h6>
+                  <p>
+                    Mulai transformasi dengan instruktur profesional, harga yang
+                    terjangkau, dan kurikulum terbaik
+                  </p>
+                </div>
+                <div class="author">
+                  <img src="./img/Avatar8.png" alt="" />
+                  <div class="author-name">
+                    <p>Jenna Ortega</p>
+                    <p>Senior Accountant di <b>Gojek</b></p>
+                  </div>
+                </div>
               </div>
             </div>
             <div class="cont-price">
@@ -347,8 +401,16 @@
           </div>
         </div>
       </div>
-      <div class="gap"></div>
-      <div class="sosialmedia"></div>
+      <div class="shadow"></div>
+      <div class="container-media">
+        <p>@2023 Gerobak Sayur All Rights Reserved.</p>
+        <div class="sosialmedia">
+          <i class="fa-brands fa-linkedin-in"></i>
+          <i class="fa-brands fa-facebook-f"></i>
+          <i class="fa-brands fa-instagram"></i>
+          <i class="fa-brands fa-twitter"></i>
+        </div>
+      </div>
     </footer>
   </body>
 </html>
