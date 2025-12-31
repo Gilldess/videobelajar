@@ -409,11 +409,165 @@ select option {
   color: var(--color-quaternary);
   cursor: pointer;
 }
+/* end subscribe */
+/* footer */
+footer {
+  padding: 60px 120px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.container-footer {
+  display: flex;
+  justify-content: space-between;
+}
+.logo-videobelajar img {
+  margin-bottom: 16px;
+}
+.ket-videobelajar {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 355px;
+}
+.ket-videobelajar p:first-child {
+  font-family: var(--font-secondary);
+  font-weight: 700;
+  font-style: bold;
+  font-size: 18px;
+  letter-spacing: 0.2px;
+  color: var(--color-primary);
+}
+.ket-videobelajar p {
+  font-family: var(--font-secondary);
+  font-weight: 400;
+  font-style: medium;
+  font-size: 16px;
+  letter-spacing: 0.2px;
+  color: var(--color-secondary);
+}
+.menu-footer {
+  display: flex;
+  gap: 48px;
+}
+.kategori-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.arrow {
+  cursor: pointer;
+  display: none;
+}
+.kategori-footer p {
+  font-family: var(--font-secondary);
+  font-weight: 700;
+  font-style: bold;
+  font-size: 16px;
+  letter-spacing: 0.2px;
+  color: var(--color-primary);
+}
+.menu-kategori {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+.menu-kategori p {
+  font-family: var(--font-secondary);
+  font-weight: 500;
+  font-style: medium;
+  font-size: 16px;
+  letter-spacing: 0.2px;
+  color: var(--color-secondary);
+  cursor: pointer;
+}
+.perusahaan {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.perusahaan p {
+  font-family: var(--font-secondary);
+  font-weight: 700;
+  font-style: bold;
+  font-size: 16px;
+  letter-spacing: 0.2px;
+  color: var(--color-primary);
+}
+.menu-perusahaan {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+.menu-perusahaan p {
+  font-family: var(--font-secondary);
+  font-weight: 500;
+  font-style: medium;
+  font-size: 16px;
+  letter-spacing: 0.2px;
+  color: var(--color-secondary);
+  cursor: pointer;
+}
+.komunitas {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.komunitas p {
+  font-family: var(--font-secondary);
+  font-weight: 700;
+  font-style: bold;
+  font-size: 16px;
+  letter-spacing: 0.2px;
+  color: var(--color-primary);
+}
+.menu-komunitas {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+.menu-komunitas p {
+  font-family: var(--font-secondary);
+  font-weight: 500;
+  font-style: medium;
+  font-size: 16px;
+  letter-spacing: 0.2px;
+  color: var(--color-secondary);
+  cursor: pointer;
+}
+.shadow {
+  width: 100%;
+  padding-top: 32px;
+  border-bottom: 1px solid var(--color-secondary);
+}
+.container-media {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.container-media p {
+  font-family: var(--font-secondary);
+  font-weight: 500;
+  font-style: medium;
+  font-size: 16px;
+  letter-spacing: 0.2px;
+  color: var(--color-secondary);
+}
+.sosialmedia {
+  display: flex;
+  gap: 15px;
+}
+.sosialmedia i {
+  cursor: pointer;
+  height: 35px;
+  width: 35px;
+  border: 1.5px solid var(--color-secondary);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
 @media (max-width: 640px) {
-  /* footer */
-  footer {
-    overflow-x: hidden;
-  }
   /* main */
   main {
     padding: 28px 20px;
@@ -541,7 +695,7 @@ select option {
     background: none;
     width: 280px;
     justify-content: center;
-    align-items: center
+    align-items: center;
   }
   .input-sub input {
     padding: 10px 8px 10px 12px;
@@ -572,159 +726,63 @@ select option {
   .avatar {
     display: none;
   }
-}
-/* end subscribe */
-/* footer */
-footer {
-  padding: 60px 120px;
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-}
-.container-footer {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-.logo-videobelajar img {
-  margin-bottom: 16px;
-}
-.ket-videobelajar {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  width: 355px;
-}
-.ket-videobelajar p:first-child {
-  font-family: var(--font-secondary);
-  font-weight: 700;
-  font-style: bold;
-  font-size: 18px;
-  letter-spacing: 0.2px;
-  color: var(--color-primary);
-}
-.ket-videobelajar p {
-  font-family: var(--font-secondary);
-  font-weight: 400;
-  font-style: medium;
-  font-size: 16px;
-  letter-spacing: 0.2px;
-  color: var(--color-secondary);
-}
-.menu-footer {
-  display: flex;
-  gap: 48px;
-}
-.kategori-footer {
-  display: flex;
-  flex-direction: column;
-  gap: 15px;
-}
-.kategori-footer p {
-  font-family: var(--font-secondary);
-  font-weight: 700;
-  font-style: bold;
-  font-size: 16px;
-  letter-spacing: 0.2px;
-  color: var(--color-primary);
-}
-.menu-kategori {
-  display: flex;
-  flex-direction: column;
-  gap: 13px;
-}
-.menu-kategori p {
-  font-family: var(--font-secondary);
-  font-weight: 500;
-  font-style: medium;
-  font-size: 16px;
-  letter-spacing: 0.2px;
-  color: var(--color-secondary);
-  cursor: pointer;
-}
-.perusahaan {
-  display: flex;
-  flex-direction: column;
-  gap: 15px;
-}
-.perusahaan p {
-  font-family: var(--font-secondary);
-  font-weight: 700;
-  font-style: bold;
-  font-size: 16px;
-  letter-spacing: 0.2px;
-  color: var(--color-primary);
-}
-.menu-perusahaan {
-  display: flex;
-  flex-direction: column;
-  gap: 13px;
-}
-.menu-perusahaan p {
-  font-family: var(--font-secondary);
-  font-weight: 500;
-  font-style: medium;
-  font-size: 16px;
-  letter-spacing: 0.2px;
-  color: var(--color-secondary);
-  cursor: pointer;
-}
-.komunitas {
-  display: flex;
-  flex-direction: column;
-  gap: 15px;
-}
-.komunitas p {
-  font-family: var(--font-secondary);
-  font-weight: 700;
-  font-style: bold;
-  font-size: 16px;
-  letter-spacing: 0.2px;
-  color: var(--color-primary);
-}
-.menu-komunitas {
-  display: flex;
-  flex-direction: column;
-  gap: 13px;
-}
-.menu-komunitas p {
-  font-family: var(--font-secondary);
-  font-weight: 500;
-  font-style: medium;
-  font-size: 16px;
-  letter-spacing: 0.2px;
-  color: var(--color-secondary);
-  cursor: pointer;
-}
-.shadow {
-  width: 100%;
-  padding-top: 32px;
-  border-bottom: 1px solid var(--color-secondary);
-}
-.container-media {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-.container-media p {
-  font-family: var(--font-secondary);
-  font-weight: 500;
-  font-style: medium;
-  font-size: 16px;
-  letter-spacing: 0.2px;
-  color: var(--color-secondary);
-}
-.sosialmedia {
-  display: flex;
-  gap: 15px;
-}
-.sosialmedia i {
-  cursor: pointer;
-  height: 35px;
-  width: 35px;
-  border: 1.5px solid var(--color-secondary);
-  border-radius: 20px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  /* footer */
+  footer {
+    padding: 20px;
+    gap: 16px;
+    border-top: 1px solid var(--color-secondary);
+  }
+  .container-footer {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .logo-videobelajar img {
+    width: 170px;
+  }
+  .ket-videobelajar {
+    width: fit-content;
+    gap: 8px;
+  }
+  .ket-videobelajar p {
+    font-size: 14px;
+  }
+  .menu-footer {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .kategori-footer {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  .menu-kategori {
+    display: none;
+  }
+  .arrow {
+    display: block;
+  }
+  .perusahaan {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  .menu-perusahaan {
+    display: none;
+  }
+  .komunitas {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  .menu-komunitas {
+    display: none;
+  }
+  .shadow {
+    padding: 0;
+  }
+  .container-media {
+    flex-direction: column-reverse;
+    align-items: start;
+    gap: 12px;
+  }
+  .container-media p {
+    width: 80%;
+  }
 }
