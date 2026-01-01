@@ -1,0 +1,186 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+header {
+    padding: 12px 120px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e6e6e6;
+}
+
+nav {
+    height: 56px;
+    display: flex;
+    align-items: center;
+}
+main {
+    background: #FFF7D7CC;
+    height: calc(100vh - 56px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container-login {
+    padding: 36px;
+    background: #ffffff;
+    border: 1px solid #e6e6e6;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+    width: 590px;
+}
+.title-login {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    text-align: center;
+}
+.title-login h3 {
+    font-family: 'poppins', sans-serif;
+    font-style: bold;
+    font-size: 32px;
+    font-weight: 600;
+    color: #333333;
+}
+.title-login p {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    color: #666666;
+    letter-spacing: 0.2px;
+}
+.container-form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.form-login {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.email {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.email label {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    color: #4A505C;
+}
+.email input {
+    border: 1px solid #F1F1F1;
+    padding: 10px 8px;
+    border-radius: 6px;
+}
+.password {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.password label {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    color: #4A505C;
+}
+.input-password {
+    border: 1px solid #F1F1F1;
+    padding: 10px 8px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.input-password input {
+    border: none;
+    outline: none;
+    width: 100%;
+}
+.form-login p {
+    text-align: end;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    font-style: medium;
+    color: #4A505C;
+}
+.btn {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.add {
+    background: #3ECF4C;
+    border: none;
+    color: #ffffff;
+    padding: 10px 26px;
+    border-radius: 10px;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    font-style: bold;
+    cursor: pointer;
+}
+.sign-in {
+    background: #E2FCD9CC;
+    border: none;
+    color: #3ECF4C;
+    padding: 10px 26px;
+    border-radius: 10px;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    font-style: bold;
+    cursor: pointer;
+}
+.decoration {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.decoration::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background: #F1F1F1;
+  z-index: 1;
+}
+.decoration p {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    color: #4A505C;
+    padding: 20px;
+    background: #ffffff;
+    z-index: 2;
+}
+.with-google {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #E6E6E6;
+    border-radius: 10px;
+    padding: 8px 26px;
+}
+.with-google p {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    font-style: bold;
+    letter-spacing: 0.2px;
+    color: #4A505C;
+}

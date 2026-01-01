@@ -24,6 +24,7 @@ header {
   height: 40px;
   overflow: hidden;
   border-radius: 10px;
+  object-fit: cover;
 }
 nav {
   display: flex;
@@ -567,10 +568,11 @@ footer {
   align-items: center;
   justify-content: center;
 }
-@media (max-width: 640px) {
+
+@media (max-width: 430px) {
   /* main */
   main {
-    padding: 28px 20px;
+    padding: 20px 16px;
     gap: 24px;
   }
   .hero {
@@ -784,5 +786,357 @@ footer {
   }
   .container-media p {
     width: 80%;
+  }
+}
+@media (min-width: 481px) and (max-width: 768px) {
+  /* header */
+  header {
+    padding: 12px 20px;
+    border-bottom: 1px solid var(--color-secondary);
+    border-top: 1px solid var(--color-secondary);
+    justify-content: space-between;
+  }
+  .logo {
+    padding: 0;
+    width: 152px;
+  }
+  nav {
+    width: 700px;
+  }
+  /* main */
+  main {
+    padding: 32px 50px;
+    gap: 24px;
+  }
+  .hero {
+    padding: 37px 20px;
+    gap: 24px;
+  }
+  .title {
+    gap: 12px;
+    width: fit-content;
+  }
+  .title h1 {
+    font-size: 24px;
+    text-align: center;
+    padding: 0 2px;
+  }
+  .title p {
+    font-size: 14px;
+    text-align: center;
+  }
+  .hero button {
+    padding: 10px 7.5px;
+    font-size: 14px;
+    font-weight: 400;
+    font-style: medium;
+    letter-spacing: 0;
+  }
+  /* videobelajar */
+  .videobelajar {
+    gap: 24px;
+  }
+  .title-card h3 {
+    font-size: 24px;
+  }
+  .title-card p {
+    font-size: 14px;
+    width: 90%;
+  }
+  .container-video {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  .content {
+    padding: 16px;
+    gap: 8px;
+  }
+  .container-title {
+    flex-direction: row;
+    gap: 12px;
+    align-items: center;
+  }
+  .img-video {
+    height: 82px;
+    width: 82px;
+  }
+  .img-video img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .title-video h6 {
+    font-size: 16px;
+    margin-bottom: 0;
+  }
+  .title-video p {
+    display: none;
+  }
+  .container-author {
+    gap: 8px;
+  }
+  .author {
+    gap: 8px;
+  }
+  .author img {
+    width: 36px;
+    height: 36px;
+  }
+  .author-name p:first-child {
+    font-size: 14px;
+  }
+  .author-name p:last-child {
+    font-size: 12px;
+  }
+  .author-name b {
+    display: none;
+  }
+  .author-nameb span {
+    display: none;
+  }
+  .cont-price h4 {
+    font-size: 20px;
+  }
+  /* subscribe */
+  .call {
+    padding: 20px;
+  }
+  .container-sub {
+    display: flex;
+    justify-content: center;
+  }
+  .deskription h3 {
+    font-size: 24px;
+    font-weight: 600;
+  }
+  .deskription p {
+    font-size: 14px;
+    font-weight: 400;
+  } *
+  /* footer */
+  footer {
+    padding: 20px;
+    gap: 16px;
+    border-top: 1px solid var(--color-secondary);
+  }
+  .container-footer {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .logo-videobelajar img {
+    width: 170px;
+  }
+  .ket-videobelajar {
+    width: fit-content;
+    gap: 8px;
+  }
+  .ket-videobelajar p {
+    font-size: 14px;
+  }
+  .menu-footer {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .kategori-footer {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  .menu-kategori {
+    display: none;
+  }
+  .arrow {
+    display: block;
+  }
+  .perusahaan {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  .menu-perusahaan {
+    display: none;
+  }
+  .komunitas {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  .menu-komunitas {
+    display: none;
+  }
+  .shadow {
+    padding: 0;
+  }
+  .container-media {
+    flex-direction: column-reverse;
+    align-items: start;
+    gap: 12px;
+  }
+  .container-media p {
+    width: 80%;
+  }
+}
+@media (min-width: 770px) and (max-width: 1030px) {
+  /* header */
+  header {
+    padding: 12px 20px;
+    border-bottom: 1px solid var(--color-secondary);
+    border-top: 1px solid var(--color-secondary);
+    justify-content: space-between;
+  }
+  .logo {
+    padding: 0;
+    width: 152px;
+  }
+  nav {
+    width: 900px;
+  }
+  /* main */
+  main {
+    padding: 43px 60px;
+    gap: 24px;
+  }
+  .hero {
+    padding: 37px 20px;
+    gap: 24px;
+  }
+  .title {
+    gap: 12px;
+    width: 700px;
+  }
+  .title h1 {
+    font-size: 24px;
+    text-align: center;
+    padding: 0 2px;
+  }
+  .title p {
+    font-size: 14px;
+    text-align: center;
+  }
+  .hero button {
+    padding: 10px 7.5px;
+    font-size: 14px;
+    font-weight: 400;
+    font-style: medium;
+    letter-spacing: 0;
+  }
+  /* videobelajar */
+  .videobelajar {
+    gap: 24px;
+  }
+  .title-card h3 {
+    font-size: 24px;
+  }
+  .title-card p {
+    font-size: 14px;
+    width: 90%;
+  }
+  .container-video {
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+  }
+  .content {
+    padding: 20px;
+    gap: 8px;
+  }
+  .container-title {
+    gap: 12px;
+    align-items: center;
+  }
+  .img-video {
+    height: 200px;
+    width: 100%;
+    overflow: hidden;
+  }
+  .img-video img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .title-video h6 {
+    font-size: 16px;
+    margin-bottom: 0;
+  }
+  .container-author {
+    gap: 8px;
+  }
+  .author {
+    gap: 8px;
+  }
+  .author img {
+    width: 36px;
+    height: 36px;
+  }
+  .author-name p:first-child {
+    font-size: 14px;
+  }
+  .author-name p:last-child {
+    font-size: 12px;
+  }
+  .author-name b {
+    display: none;
+  }
+  .author-nameb span {
+    display: none;
+  }
+  .cont-price h4 {
+    font-size: 20px;
+  }
+  /* subscribe */
+  .call {
+    padding: 20px;
+  }
+  .container-sub {
+    display: flex;
+    justify-content: center;
+  }
+  .deskription h3 {
+    font-size: 24px;
+    font-weight: 600;
+  }
+  .deskription p {
+    font-size: 14px;
+  }
+  .input-sub {
+    flex-direction: row;
+    gap: 16px;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    padding: 8px 8px 8px 32px;
+    border-radius: 10px;
+    background: var(--color-quaternary);
+  }
+  .input-sub input {
+    padding: 10px 8px 10px 12px;
+    border-radius: 10px;
+    text-align: center;
+    width: 100%;
+  }
+  .input-sub button {
+    padding: 10px 26px;
+    cursor: pointer;
+  }
+  /* footer */
+  footer {
+    padding: 20px;
+    gap: 16px;
+    border-top: 1px solid var(--color-secondary);
+  }
+  .container-footer {
+    gap: 16px;
+  }
+  .logo-videobelajar img {
+    width: 170px;
+  }
+  .ket-videobelajar {
+    gap: 12px;
+    width: 355px;
+  }
+  .ket-videobelajar p:first-child {
+    font-size: 18px;
+  }
+  .ket-videobelajar p {
+    font-size: 14px;
+  }
+  .menu-footer {
+    gap: 24px;
   }
 }
