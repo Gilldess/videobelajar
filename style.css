@@ -42,12 +42,53 @@ nav {
   display: none;
 }
 .kategori {
+  display: flex;
+  gap: 16px;
+  cursor: pointer;
+  align-items: center;
+}
+.kategori p {
   font-family: var(--font-secondary);
   font-size: 16px;
   font-weight: 500;
   font-style: medium;
   letter-spacing: 0.2px;
   color: var(--color-secondary);
+}
+.kategori:hover .link {
+  display: flex;
+}
+.link {
+  display: none;
+  gap: 8px;
+}
+.link a:first-child {
+  background: #3ecf4c;
+  border: none;
+  padding: 10px 26px;
+  border-radius: 10px;
+  font-family: "DM Sans", sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  font-style: bold;
+  cursor: pointer;
+  color: #ffffff;
+}
+.link a {
+  text-decoration: none;
+  color: inherit;
+}
+.link a:last-child {
+    background: #e2fcd9cc;
+  border: none;
+  color: #3ecf4c;
+  padding: 10px 26px;
+  border-radius: 10px;
+  font-family: "DM Sans", sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  font-style: bold;
+  cursor: pointer;
 }
 /* end header */
 /* section hero */
@@ -912,7 +953,8 @@ footer {
   .deskription p {
     font-size: 14px;
     font-weight: 400;
-  } *
+  }
+  *
   /* footer */
   footer {
     padding: 20px;
